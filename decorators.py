@@ -53,3 +53,24 @@
 #         print("hello")
 # s=student()
 # s.display()#function decorator
+
+
+# duck typing
+# class Dog:
+#     def sound(self):
+#         print("barking")
+# class Cat:
+#     def sound(self):
+#         print("meow ,meow")
+# class duck:
+#     def sound(self):
+#         print("back back")
+# def make_sound(typing):
+#     typing.sound()
+# d = Dog()
+# c = Cat()
+# du = duck()
+
+# make_sound(d)
+# make_sound(c)
+# make_sound(du)  # duck typing
