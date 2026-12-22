@@ -33,6 +33,10 @@
 # print(freq)  
 
 #remove duplicte values
-
-    
+# a="programming"
+# b=""
+# for i in a:
+#     if i not in b:
+#         b=b+i
+# print(b)
 
