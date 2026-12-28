@@ -52,7 +52,7 @@
 #     def display(self):
 #         print("hello")
 # s=student()
-# s.display()#function decorator
+# s.display()#method decorator
 
 
 # duck typing
@@ -74,3 +74,16 @@
 # make_sound(d)
 # make_sound(c)
 # make_sound(du)  # duck typing
+
+def decorator(fun):
+    def wrapper(self):
+        print("thanku")
+        fun(self)
+        print("welcome")
+    return wrapper
+class student:
+    @decorator
+    def display(self):
+        print("hello")
+s=student()
+s.display()
